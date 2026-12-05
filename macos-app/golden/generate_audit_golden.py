@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : Audit golden generator
+#  File         : macos-app/golden/generate_audit_golden.py
+#  Description  : Exports audit CSV, summary and plan goldens from the Python reference for Swift tests
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.1.0
+#  Created      : 2026-08-05
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+#  Runtime      : Python 3
+# =============================================================================
 """Export audit ARTIFACT goldens from the Python reference implementation for the Swift M3
 persistence gate: the rendered `.detail.csv` text, the rendered `.summary.md`
 text, and the plan JSON as a parsed object (shape comparison; fingerprints are

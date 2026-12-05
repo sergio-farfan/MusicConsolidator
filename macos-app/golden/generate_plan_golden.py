@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : Plan golden generator
+#  File         : macos-app/golden/generate_plan_golden.py
+#  Description  : Exports build_plan and merge plan goldens from the Python reference for Swift tests
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.1.0
+#  Created      : 2026-08-05
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+#  Runtime      : Python 3
+# =============================================================================
 """Export plan golden fixtures from the Python reference implementation (resolver.build_plan /
 resolver.build_merge_plan) for the Swift M2 parity gate.
 

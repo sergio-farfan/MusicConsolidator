@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : Normalize golden generator
+#  File         : macos-app/golden/generate_golden.py
+#  Description  : Exports text normalisation and duration goldens from the Python reference for Swift tests
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.1.0
+#  Created      : 2026-08-05
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+#  Runtime      : Python 3
+# =============================================================================
 """Export golden fixtures from the Python reference implementation (apple_music_consolidator.normalize).
 
 Run from the project root so `apple_music_consolidator` is importable:

@@ -1,3 +1,15 @@
+// ============================================================================
+//  Title        : App icon generator
+//  File         : macos-app/assets/appicon/make-icon.swift
+//  Description  : Draws the app icon variants as a gradient squircle with SF Symbols
+//  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+//  Version      : 1.1.0
+//  Created      : 2026-08-05
+//  Updated      : 2026-12-04
+//  License      : MIT (see LICENSE)
+//  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+//  Runtime      : Swift
+// ============================================================================
 // make-icon.swift — programmatic app icon generator for AppleMusicConsolidator.
 // Draws a Big Sur-style squircle with a gradient and composes SF Symbols as
 // the mark. Run: swift make-icon.swift <variant 1|2|3> <output.png> [size]

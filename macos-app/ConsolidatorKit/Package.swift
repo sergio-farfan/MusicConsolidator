@@ -1,4 +1,16 @@
 // swift-tools-version: 6.0
+// ============================================================================
+//  Title        : ConsolidatorKit manifest
+//  File         : macos-app/ConsolidatorKit/Package.swift
+//  Description  : SwiftPM manifest for the core, Music bridge and app targets
+//  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+//  Version      : 1.1.0
+//  Created      : 2026-08-05
+//  Updated      : 2026-12-04
+//  License      : MIT (see LICENSE)
+//  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+//  Runtime      : Swift
+// ============================================================================
 import PackageDescription
 
 let package = Package(

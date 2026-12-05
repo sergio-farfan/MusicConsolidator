@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : Script golden generator
+#  File         : macos-app/golden/generate_script_golden.py
+#  Description  : Exports generated JXA and apply script text goldens for Swift byte-parity tests
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.1.0
+#  Created      : 2026-08-05
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/MusicConsolidator
+#  Runtime      : Python 3
+# =============================================================================
 """Export script-TEXT golden fixtures from the Python reference implementation
 (music_bridge.build_read_jxa / build_apply_script / build_merge_apply_script)
 for the Swift M4 byte-parity gate.
