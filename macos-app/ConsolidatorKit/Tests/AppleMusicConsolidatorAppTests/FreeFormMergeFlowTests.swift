@@ -1,6 +1,6 @@
 // FreeFormMergeFlowTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // 2026-08-06 free-form merge design, Task 2 — model + UI: the merge tab's
 // "Merge selected as one…" footer action resolves the CURRENT selection
 // (checked groups' copies + checked singletons) into one ascending-

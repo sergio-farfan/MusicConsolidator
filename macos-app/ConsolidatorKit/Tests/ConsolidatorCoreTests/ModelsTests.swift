@@ -1,6 +1,6 @@
 // ModelsTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Codable round-trip and strict-decode (reject unknown/missing keys) tests for
 // TrackSnapshot / PlaylistSnapshot, mirroring the guarantees Python's
 // `_require_exact_fields` enforces in apple_music_consolidator/models.py.

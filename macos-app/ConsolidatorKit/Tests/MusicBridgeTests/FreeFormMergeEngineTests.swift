@@ -1,6 +1,6 @@
 // FreeFormMergeEngineTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // New coverage for the free-form merge engine's MusicBridge half (2026-08-06
 // free-form design, Task 1 — Swift-native, no Python counterpart, no CLI
 // surface): the CRITICAL same-name byte-identity pin, the free-form writer's

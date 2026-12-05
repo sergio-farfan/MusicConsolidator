@@ -1,6 +1,6 @@
 // UnifiedMergeRowTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // 2026-08-11 unified merge list, Task 1 — the pure row builder (`mergeRows`)
 // that interleaves same-name groups and singletons into ONE alphabetical
 // ALL PLAYLISTS checklist (mirrors `cleanupRows`' shape: pure, display-only,

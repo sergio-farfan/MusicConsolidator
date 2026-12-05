@@ -1,6 +1,6 @@
 // DirectMutationScriptBuilder.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 //
 // Sources/MusicBridge/DirectMutationScriptBuilder.swift
 // Direct user-responsible mutations (Sergio, 2026-08-06, superseding the

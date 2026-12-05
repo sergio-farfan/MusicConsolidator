@@ -1,6 +1,6 @@
 // ScriptCompileTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Compile-only gates and non-tell handler probes, mirroring the reference's test
 // mechanics in tests/test_music_bridge.py.
 //

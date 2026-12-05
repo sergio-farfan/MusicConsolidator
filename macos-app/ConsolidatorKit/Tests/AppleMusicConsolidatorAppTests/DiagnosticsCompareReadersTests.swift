@@ -1,6 +1,6 @@
 // DiagnosticsCompareReadersTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Task 3 (bulk-read-speedup): the Diagnostics "Compare readers" action —
 // legacy vs columnar for BOTH the library listing (`legacyListPlaylistsScript`
 // vs the live `buildListPlaylistsJXA`) and one playlist snapshot

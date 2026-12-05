@@ -1,6 +1,6 @@
 // ApplyProgressSeamTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // M9 — the ADDITIVE apply-progress seam on MusicBridgeSession: an optional
 // phase callback the orchestration invokes at its EXISTING internal stage
 // boundaries (re-reading source(s) → revalidating → asserting target absent

@@ -1,6 +1,6 @@
 // ScriptGoldenTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Golden gate for M4: the Swift MusicScriptBuilder WRITER output
 // (buildApplyScript, buildMergeApplyScript) must match the Python reference
 // implementation's generated script TEXT byte-for-byte, for every writer

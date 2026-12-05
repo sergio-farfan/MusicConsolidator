@@ -1,6 +1,6 @@
 // DiagnosticsView.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // The M6b read harness, retained as the app's DIAGNOSTICS surface (M7):
 // preflight, raw all-copies read, raw-wire-JSON export, and (Task 3,
 // bulk-read-speedup) "Compare readers" — the fidelity-probe surface for

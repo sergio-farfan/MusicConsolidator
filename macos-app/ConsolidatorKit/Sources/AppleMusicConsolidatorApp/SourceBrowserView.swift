@@ -1,6 +1,6 @@
 // SourceBrowserView.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // M8 — the sectioned source browser (design Option B), recomposed in fix
 // round 2 and unified in the 2026-08-11 merge-list redesign. Merge tab: ONE
 // alphabetical ALL PLAYLISTS checklist (`mergeRows`) — a same-name group is

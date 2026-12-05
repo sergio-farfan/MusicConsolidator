@@ -1,6 +1,6 @@
 // SelectionStructuralTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Wave A (spec A4) — offscreen structural pins for the browser selection
 // controls: Select all / Clear render on the ALL PLAYLISTS header, on both
 // the merge tab (2026-08-11 unified list) and the consolidate tab ONLY,

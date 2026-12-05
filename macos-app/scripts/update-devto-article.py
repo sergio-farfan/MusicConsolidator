@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # update-devto-article.py
 # Apple Music Consolidator
-# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 """Push dev-to-article.md to the published dev.to article.
 
 Usage:

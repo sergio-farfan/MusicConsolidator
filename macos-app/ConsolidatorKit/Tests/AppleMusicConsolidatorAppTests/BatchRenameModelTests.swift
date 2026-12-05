@@ -1,6 +1,6 @@
 // BatchRenameModelTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Batch rename (Sergio, 2026-08-06): the model layer for a multi-playlist
 // rename dispatched straight from the cleanup UI — a `.batchRename` pending
 // action, per-row drafts seeded from the live listing, a literal find/replace

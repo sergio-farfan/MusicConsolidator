@@ -1,6 +1,6 @@
 // Models.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Swift port of apple_music_consolidator/models.py: TrackSnapshot,
 // PlaylistSnapshot (M1) plus DuplicateDecision, ConsolidationPlan, MergePlan,
 // AuditPaths, ApplyResult, and combineSourceTracks (M2).

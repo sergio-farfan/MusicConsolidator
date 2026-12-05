@@ -1,7 +1,7 @@
 #!/bin/bash
 # package-dmg.sh
 # Apple Music Consolidator
-# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 #
 # Package the signed AppleMusicConsolidator.app into a compressed,
 # installer-style .dmg with an /Applications drag-symlink, Finder icon

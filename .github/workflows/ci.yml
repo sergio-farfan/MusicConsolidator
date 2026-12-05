@@ -1,6 +1,6 @@
 # ci.yml
 # Apple Music Consolidator
-# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+# Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 #
 # Full offline test suite on every push and pull request. The suite never
 # touches a live Music library; the osacompile/live gates are guarded by

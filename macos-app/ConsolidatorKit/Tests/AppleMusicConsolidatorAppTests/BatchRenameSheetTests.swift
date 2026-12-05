@@ -1,6 +1,6 @@
 // BatchRenameSheetTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Task 2 (Sergio, 2026-08-06) — offscreen structural tests for the
 // batch-rename sheet panel (find/replace helper, per-row editable fields,
 // commit gated on the changed-draft count) and the Cleanup footer's "Rename

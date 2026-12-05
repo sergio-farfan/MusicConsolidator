@@ -1,6 +1,6 @@
 // DirectMutationModelTests.swift
 // Apple Music Consolidator
-// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. All rights reserved.
+// Copyright (C) 2026 Sergio Farfan <sergio.farfan@gmail.com>. MIT License (see LICENSE).
 // Direct mutations (Sergio, 2026-08-06): confirm-then-dispatch, zero
 // refusals, display patch per success, first failure stops the batch.
 import Foundation
